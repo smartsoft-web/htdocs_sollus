@@ -1,0 +1,63 @@
+[25-Jul-2025 13:23:26 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Field 'id' doesn't have a default value in /home2/pedrow34/public_html/cadastro_fornecedor.php:97
+Stack trace:
+#0 /home2/pedrow34/public_html/cadastro_fornecedor.php(97): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home2/pedrow34/public_html/cadastro_fornecedor.php on line 97
+[25-Jul-2025 13:24:11 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Field 'id' doesn't have a default value in /home2/pedrow34/public_html/cadastro_fornecedor.php:97
+Stack trace:
+#0 /home2/pedrow34/public_html/cadastro_fornecedor.php(97): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home2/pedrow34/public_html/cadastro_fornecedor.php on line 97
+[29-Jul-2025 07:25:16 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Field 'id' doesn't have a default value in /home2/pedrow34/public_html/admin_licitacoes.php:61
+Stack trace:
+#0 /home2/pedrow34/public_html/admin_licitacoes.php(61): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home2/pedrow34/public_html/admin_licitacoes.php on line 61
+[29-Jul-2025 07:25:32 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Field 'id' doesn't have a default value in /home2/pedrow34/public_html/admin_licitacoes.php:61
+Stack trace:
+#0 /home2/pedrow34/public_html/admin_licitacoes.php(61): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home2/pedrow34/public_html/admin_licitacoes.php on line 61
+[29-Jul-2025 07:26:24 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Field 'id' doesn't have a default value in /home2/pedrow34/public_html/admin_licitacoes.php:61
+Stack trace:
+#0 /home2/pedrow34/public_html/admin_licitacoes.php(61): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home2/pedrow34/public_html/admin_licitacoes.php on line 61
+[29-Jul-2025 10:02:43 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Field 'id' doesn't have a default value in /home2/pedrow34/public_html/admin_licitacoes.php:61
+Stack trace:
+#0 /home2/pedrow34/public_html/admin_licitacoes.php(61): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home2/pedrow34/public_html/admin_licitacoes.php on line 61
+[29-Jul-2025 10:15:21 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Field 'id' doesn't have a default value in /home2/pedrow34/public_html/admin_licitacoes.php:61
+Stack trace:
+#0 /home2/pedrow34/public_html/admin_licitacoes.php(61): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home2/pedrow34/public_html/admin_licitacoes.php on line 61
+[29-Jul-2025 10:15:30 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Field 'id' doesn't have a default value in /home2/pedrow34/public_html/admin_licitacoes.php:61
+Stack trace:
+#0 /home2/pedrow34/public_html/admin_licitacoes.php(61): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home2/pedrow34/public_html/admin_licitacoes.php on line 61
+[29-Jul-2025 18:32:32 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Field 'id' doesn't have a default value in /home2/pedrow34/public_html/admin_licitacoes.php:72
+Stack trace:
+#0 /home2/pedrow34/public_html/admin_licitacoes.php(72): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home2/pedrow34/public_html/admin_licitacoes.php on line 72
+[29-Jul-2025 18:37:17 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Field 'id' doesn't have a default value in /home2/pedrow34/public_html/admin_licitacoes.php:67
+Stack trace:
+#0 /home2/pedrow34/public_html/admin_licitacoes.php(67): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home2/pedrow34/public_html/admin_licitacoes.php on line 67
+[29-Jul-2025 18:41:45 America/Fortaleza] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/pedrow34/public_html/admin_licitacoes.php on line 2
+[29-Jul-2025 18:43:29 America/Fortaleza] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/pedrow34/public_html/admin_licitacoes.php on line 2
+[29-Jul-2025 19:39:24 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Field 'id' doesn't have a default value in /home2/pedrow34/public_html/admin_licitacoes.php:62
+Stack trace:
+#0 /home2/pedrow34/public_html/admin_licitacoes.php(62): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home2/pedrow34/public_html/admin_licitacoes.php on line 62
+[29-Jul-2025 20:07:51 America/Fortaleza] PHP Fatal error:  Uncaught mysqli_sql_exception: Field 'id' doesn't have a default value in /home2/pedrow34/public_html/enviar_documento.php:58
+Stack trace:
+#0 /home2/pedrow34/public_html/enviar_documento.php(58): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home2/pedrow34/public_html/enviar_documento.php on line 58
+[30-Aug-2025 00:28:08 America/Fortaleza] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home2/pedrow34/public_html/admin_licitacoes.php on line 6
